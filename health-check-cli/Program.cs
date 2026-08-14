@@ -5,7 +5,7 @@ using System.IO;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using System.linq;
+using System.Linq;
 
 namespace UrlChecker;
 
@@ -122,21 +122,28 @@ class Program
             "https://www.google.com",
             "https://httpstat.us/500"
         };
-        var checker = new UrlCheckerService(Log);
-        Log($"Toplam {urls.Count} URL kontrol edilecek...");
-        var results = await checker.CheckUrlsAsync(urls);
-        Console.WriteLine("\n=== SONUÇLAR ===");
-        foreach (var r in results)
+        while (true)
         {
-            Console.WriteLine($"URL: {r.Url}");
-            Console.WriteLine($"Status : {r.Status?.ToString()?? "N/A"}");
-            Console.WriteLine($"Süre : {r.Duration}ms");
-            Console.WriteLine($"Deneme : {r.Attempt}");
-            Console.WriteLine($"Başarılı :{r.Error ?? "-"} ");
-            Console.WriteLine();
-        }
-        var successCount = results.Count(r => r.Ok);
-        Console.WriteLine($"Özet : {successCount}/{results.Count} URL başarılı");
+            var checker = new UrlCheckerService(Log);
+            Log($"Toplam {urls.Count} URL kontrol edilecek...");
+            var results = await checker.CheckUrlsAsync(urls);
+            Console.WriteLine("\n=== SONUÇLAR ===");
+            foreach (var r in results)
+            {
+                Console.WriteLine($"URL: {r.Url}");
+                Console.WriteLine($"Status : {r.Status?.ToString() ?? "N/A"}");
+                Console.WriteLine($"Süre : {r.Duration}ms");
+                Console.WriteLine($"Deneme : {r.Attempt}");
+                Console.WriteLine($"Durum : {(r.Ok ? "Başarılı" : "Başarısız")}");
+                Console.WriteLine();
+            }
 
+
+            var successCount = results.Count(r => r.Ok);
+            Console.WriteLine($"Özet : {successCount}/{results.Count} URL başarılı");
+            Console.WriteLine($"Başarısız : {results.Count - successCount} URL başarısız");
+            Log("5 dakika bekleniyor...");
+            await Task.Delay(TimeSpan.FromMinutes(5));
+        }
     }
 }
