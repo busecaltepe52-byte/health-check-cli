@@ -1,0 +1,14 @@
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\bin\Debug\net10.0\health-check-cli.exe
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\bin\Debug\net10.0\health-check-cli.deps.json
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\bin\Debug\net10.0\health-check-cli.runtimeconfig.json
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\bin\Debug\net10.0\health-check-cli.dll
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\bin\Debug\net10.0\health-check-cli.pdb
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\health-check-cli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\health-check-cli.AssemblyInfoInputs.cache
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\health-check-cli.AssemblyInfo.cs
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\health-check-cli.csproj.CoreCompileInputs.cache
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\health-check-cli.dll
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\refint\health-check-cli.dll
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\health-check-cli.pdb
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\health-check-cli.genruntimeconfig.cache
+C:\Users\buse\source\repos\health-check-cli\health-check-cli\obj\Debug\net10.0\ref\health-check-cli.dll

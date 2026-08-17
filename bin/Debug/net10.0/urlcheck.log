@@ -1,0 +1,60 @@
+2026-08-13 18:50:24 - Toplam 4 URL kontrol edilecek...
+2026-08-13 18:50:24 - [https://example.com] Deneme 1/3 başlatıldı
+2026-08-13 18:50:24 - [https://www.google.com] Deneme 1/3 başlatıldı
+2026-08-13 18:50:24 - [https://httpstat.us/500] Deneme 1/3 başlatıldı
+2026-08-13 18:50:24 - [https://noneexinstent-domain-xyz123.com] Deneme 1/3 başlatıldı
+2026-08-13 18:50:25 - [https://noneexinstent-domain-xyz123.com] Deneme 1 hata: Bilinen böyle bir ana bilgisayar yok. (noneexinstent-domain-xyz123.com:443)
+2026-08-13 18:50:25 - [https://example.com] Başarılı-Status 200,Süre: 580ms
+2026-08-13 18:50:25 - [https://www.google.com] Başarılı-Status 200,Süre: 963ms
+2026-08-13 18:50:26 - [https://noneexinstent-domain-xyz123.com] Deneme 2/3 başlatıldı
+2026-08-13 18:50:26 - [https://noneexinstent-domain-xyz123.com] Deneme 2 hata: Bilinen böyle bir ana bilgisayar yok. (noneexinstent-domain-xyz123.com:443)
+2026-08-13 18:50:27 - [https://noneexinstent-domain-xyz123.com] Tüm denemeler başarısız oldu
+2026-08-13 18:50:27 - [https://httpstat.us/500] Deneme 1 hata: An error occurred while sending the request.
+2026-08-13 18:50:28 - [https://httpstat.us/500] Deneme 2/3 başlatıldı
+2026-08-13 18:50:31 - [https://httpstat.us/500] Deneme 2 hata: An error occurred while sending the request.
+2026-08-13 18:50:32 - [https://httpstat.us/500] Tüm denemeler başarısız oldu
+2026-08-13 18:50:48 - Toplam 4 URL kontrol edilecek...
+2026-08-13 18:50:48 - [https://example.com] Deneme 1/3 başlatıldı
+2026-08-13 18:50:49 - [https://www.google.com] Deneme 1/3 başlatıldı
+2026-08-13 18:50:49 - [https://httpstat.us/500] Deneme 1/3 başlatıldı
+2026-08-13 18:50:49 - [https://noneexinstent-domain-xyz123.com] Deneme 1/3 başlatıldı
+2026-08-13 18:50:49 - [https://noneexinstent-domain-xyz123.com] Deneme 1 hata: Bilinen böyle bir ana bilgisayar yok. (noneexinstent-domain-xyz123.com:443)
+2026-08-13 18:50:49 - [https://example.com] Başarılı-Status 200,Süre: 410ms
+2026-08-13 18:50:49 - [https://www.google.com] Başarılı-Status 200,Süre: 855ms
+2026-08-13 18:50:50 - [https://noneexinstent-domain-xyz123.com] Deneme 2/3 başlatıldı
+2026-08-13 18:50:50 - [https://noneexinstent-domain-xyz123.com] Deneme 2 hata: Bilinen böyle bir ana bilgisayar yok. (noneexinstent-domain-xyz123.com:443)
+2026-08-13 18:50:51 - [https://noneexinstent-domain-xyz123.com] Tüm denemeler başarısız oldu
+2026-08-13 18:50:51 - [https://httpstat.us/500] Deneme 1 hata: An error occurred while sending the request.
+2026-08-13 18:50:52 - [https://httpstat.us/500] Deneme 2/3 başlatıldı
+2026-08-13 18:50:55 - [https://httpstat.us/500] Deneme 2 hata: An error occurred while sending the request.
+2026-08-13 18:50:56 - [https://httpstat.us/500] Tüm denemeler başarısız oldu
+2026-08-13 18:51:46 - Toplam 3 URL kontrol edilecek...
+2026-08-13 18:51:46 - [https://example.com] Deneme 1/3 başlatıldı
+2026-08-13 18:51:46 - [https://www.google.com] Deneme 1/3 başlatıldı
+2026-08-13 18:51:46 - [https://httpstat.us/500] Deneme 1/3 başlatıldı
+2026-08-13 18:51:47 - [https://example.com] Başarılı-Status 200,Süre: 359ms
+2026-08-13 18:51:47 - [https://www.google.com] Başarılı-Status 200,Süre: 964ms
+2026-08-13 18:51:49 - [https://httpstat.us/500] Deneme 1 hata: An error occurred while sending the request.
+2026-08-13 18:51:50 - [https://httpstat.us/500] Deneme 2/3 başlatıldı
+2026-08-13 18:51:52 - [https://httpstat.us/500] Deneme 2 hata: An error occurred while sending the request.
+2026-08-13 18:51:53 - [https://httpstat.us/500] Tüm denemeler başarısız oldu
+2026-08-13 18:54:12 - Toplam 3 URL kontrol edilecek...
+2026-08-13 18:54:12 - [https://example.com] Deneme 1/3 başlatıldı
+2026-08-13 18:54:12 - [https://www.google.com] Deneme 1/3 başlatıldı
+2026-08-13 18:54:12 - [https://httpstat.us/500] Deneme 1/3 başlatıldı
+2026-08-13 18:54:12 - [https://example.com] Başarılı-Status 200,Süre: 438ms
+2026-08-13 18:54:13 - [https://www.google.com] Başarılı-Status 200,Süre: 932ms
+2026-08-13 18:54:15 - [https://httpstat.us/500] Deneme 1 hata: An error occurred while sending the request.
+2026-08-13 18:54:16 - [https://httpstat.us/500] Deneme 2/3 başlatıldı
+2026-08-13 18:54:18 - [https://httpstat.us/500] Deneme 2 hata: An error occurred while sending the request.
+2026-08-13 18:54:19 - [https://httpstat.us/500] Tüm denemeler başarısız oldu
+2026-08-14 10:40:44 - Toplam 3 URL kontrol edilecek...
+2026-08-14 10:40:44 - [https://example.com] Deneme 1/3 başlatıldı
+2026-08-14 10:40:44 - [https://www.google.com] Deneme 1/3 başlatıldı
+2026-08-14 10:40:44 - [https://httpstat.us/500] Deneme 1/3 başlatıldı
+2026-08-14 10:40:45 - [https://example.com] Başarılı-Status 200,Süre: 594ms
+2026-08-14 10:40:45 - [https://www.google.com] Başarılı-Status 200,Süre: 780ms
+2026-08-14 10:40:52 - [https://httpstat.us/500] Deneme 1 ZAMAN AŞIMINA UĞRADI
+2026-08-14 10:40:53 - [https://httpstat.us/500] Deneme 2/3 başlatıldı
+2026-08-14 10:41:01 - [https://httpstat.us/500] Deneme 2 ZAMAN AŞIMINA UĞRADI
+2026-08-14 10:41:02 - [https://httpstat.us/500] Tüm denemeler başarısız oldu
